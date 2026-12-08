@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="930" viewBox="0 0 1440 930" role="img" aria-labelledby="title desc">
+<title id="title">CLOPS conceptual system map</title>
+<desc id="desc">Operators use the CLOPS workspace. Slack intake, Hospitable context, account email and controlled legacy imports connect through application services to operational records. Reports and workflow views use those records. This is a conceptual illustration without production identifiers.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4d7893"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif}.eyebrow{font-size:16px;letter-spacing:3px;font-weight:700;fill:#8bbfd0}.heading{font-size:54px;font-weight:700;fill:#ffffff}.sub{font-size:22px;fill:#b7cbd9}.label{font-size:24px;font-weight:700;fill:#173348}.body{font-size:18px;fill:#476375}.small{font-size:16px;fill:#6a8190}.line{fill:none;stroke:#4d7893;stroke-width:3;marker-end:url(#arrow)}</style>
+</defs>
+<rect width="1440" height="930" fill="#f3f7fa"/>
+<rect width="1440" height="218" fill="#102d42"/>
+<text x="70" y="58" class="eyebrow">CASTLE HOST · PUBLIC CASE STUDY</text>
+<text x="70" y="125" class="heading">CLOPS connects context to action.</text>
+<text x="70" y="171" class="sub">Conceptual architecture · confidential implementation remains private</text>
+<rect x="60" y="280" width="300" height="132" rx="14" fill="#e7eff5" stroke="#b6cbd9"/>
+<text x="86" y="323" class="label">Slack / Clopsy</text>
+<text x="86" y="357" class="body">Conversation intake</text>
+<text x="86" y="385" class="body">Source links and task replies</text>
+<rect x="60" y="449" width="300" height="124" rx="14" fill="#e7eff5" stroke="#b6cbd9"/>
+<text x="86" y="491" class="label">Hospitable</text>
+<text x="86" y="525" class="body">Properties and reservations</text>
+<text x="86" y="553" class="body">Review and booking context</text>
+<rect x="60" y="610" width="300" height="124" rx="14" fill="#e7eff5" stroke="#b6cbd9"/>
+<text x="86" y="652" class="label">Legacy records</text>
+<text x="86" y="686" class="body">Preview and matching</text>
+<text x="86" y="714" class="body">Controlled import</text>
+<rect x="469" y="280" width="504" height="454" rx="16" fill="#ffffff" stroke="#83a7bc" stroke-width="2"/>
+<text x="500" y="326" class="label">CLOPS application</text>
+<text x="500" y="359" class="body">Laravel / PHP · browser workspace</text>
+<line x1="500" y1="385" x2="942" y2="385" stroke="#d4e1e9"/>
+<text x="500" y="424" class="label">Access and workflows</text>
+<text x="500" y="458" class="body">Roles · features · properties · tags</text>
+<text x="500" y="492" class="body">Claims · maintenance · reviews</text>
+<text x="500" y="524" class="body">Resolutions · feedback · triage</text>
+<rect x="500" y="555" width="442" height="68" rx="8" fill="#edf5f3"/>
+<text x="521" y="583" class="body">Processing and recovery</text>
+<text x="521" y="608" class="small">Durable jobs · stable source identity</text>
+<rect x="500" y="645" width="442" height="57" rx="8" fill="#edf1f8"/>
+<text x="521" y="680" class="body">Shared operational records</text>
+<rect x="1080" y="280" width="300" height="124" rx="14" fill="#ffffff" stroke="#b6cbd9"/>
+<text x="1106" y="322" class="label">Operators</text>
+<text x="1106" y="356" class="body">Capture, classify and act</text>
+<text x="1106" y="384" class="body">Read permitted context</text>
+<rect x="1080" y="449" width="300" height="124" rx="14" fill="#ffffff" stroke="#b6cbd9"/>
+<text x="1106" y="491" class="label">Working views</text>
+<text x="1106" y="525" class="body">Tables, counts and archives</text>
+<text x="1106" y="553" class="body">Actuals, forecasts, targets</text>
+<rect x="1080" y="610" width="300" height="124" rx="14" fill="#ffffff" stroke="#b6cbd9"/>
+<text x="1106" y="652" class="label">Account email</text>
+<text x="1106" y="686" class="body">Invitations and activation</text>
+<text x="1106" y="714" class="body">Access recovery</text>
+<path d="M360 345H469" class="line"/>
+<path d="M360 510H469" class="line"/>
+<path d="M360 672H469" class="line"/>
+<path d="M1080 344H973" class="line"/>
+<path d="M973 510H1080" class="line"/>
+<path d="M973 672H1080" class="line"/>
+<line x1="60" y1="789" x2="1380" y2="789" stroke="#cbdbe5"/>
+<text x="60" y="834" class="label">One record. Clear scope. Recoverable work.</text>
+<text x="60" y="870" class="body">Illustration of responsibilities — no production URLs, identifiers, schema or personal data.</text>
+<text x="60" y="906" class="small">Documentation edition · 8 December 2026</text>
+</svg>
