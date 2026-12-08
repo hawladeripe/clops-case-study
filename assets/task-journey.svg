@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="910" viewBox="0 0 1280 910" role="img" aria-labelledby="title desc">
+<title id="title">Synthetic CLOPS task journey</title>
+<desc id="desc">An illustrative maintenance message becomes one unallocated task, then is classified, scheduled and resolved. A repeated event returns to the same task. Source context and item identity are preserved throughout.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#487086"/></marker>
+<style>text{font-family:Arial,Helvetica,sans-serif}.title{font-size:42px;font-weight:700;fill:#173348}.sub{font-size:21px;fill:#526f80}.num{font-size:23px;font-weight:700;fill:white}.head{font-size:24px;font-weight:700;fill:#173348}.body{font-size:19px;fill:#476375}.line{stroke:#487086;stroke-width:3;fill:none;marker-end:url(#a)}</style>
+</defs>
+<rect width="1280" height="910" fill="#f3f7fa"/>
+<text x="60" y="73" class="title">A conversation becomes trackable work.</text>
+<text x="60" y="113" class="sub">Synthetic walkthrough · invented property and task context</text>
+<rect x="60" y="168" width="780" height="120" rx="14" fill="white" stroke="#b3c8d6"/>
+<circle cx="101" cy="209" r="23" fill="#224e67"/><text x="94" y="217" class="num">1</text>
+<text x="144" y="210" class="head">Capture the source</text>
+<text x="144" y="246" class="body">“The kitchen tap at Demo Property A needs attention.”</text>
+<path d="M450 288V322" class="line"/>
+<rect x="60" y="328" width="780" height="120" rx="14" fill="white" stroke="#b3c8d6"/>
+<circle cx="101" cy="369" r="23" fill="#224e67"/><text x="94" y="377" class="num">2</text>
+<text x="144" y="370" class="head">Keep one item in Unallocated</text>
+<text x="144" y="406" class="body">Preserve source context and the direct item link.</text>
+<path d="M450 448V482" class="line"/>
+<rect x="60" y="488" width="780" height="120" rx="14" fill="white" stroke="#b3c8d6"/>
+<circle cx="101" cy="529" r="23" fill="#224e67"/><text x="94" y="537" class="num">3</text>
+<text x="144" y="530" class="head">Classify and schedule</text>
+<text x="144" y="566" class="body">Maintenance · permitted property/tag · next follow-up.</text>
+<path d="M450 608V642" class="line"/>
+<rect x="60" y="648" width="780" height="120" rx="14" fill="white" stroke="#b3c8d6"/>
+<circle cx="101" cy="689" r="23" fill="#224e67"/><text x="94" y="697" class="num">4</text>
+<text x="144" y="690" class="head">Act, follow up and resolve</text>
+<text x="144" y="726" class="body">Views change; the record and its source identity remain.</text>
+<rect x="908" y="328" width="310" height="280" rx="14" fill="#e9f3ef" stroke="#a1c2b5"/>
+<text x="934" y="373" class="head">A delivery repeats</text>
+<text x="934" y="417" class="body">Find the same item.</text>
+<text x="934" y="453" class="body">Do not create a copy</text>
+<text x="934" y="481" class="body">after a move or archive.</text>
+<text x="934" y="548" class="body">Retry unfinished work.</text>
+<path d="M908 392H847" class="line"/>
+<line x1="60" y1="817" x2="1218" y2="817" stroke="#cbdbe5"/>
+<text x="60" y="863" class="sub">Conceptual illustration, not a production screenshot or real operational event.</text>
+</svg>
