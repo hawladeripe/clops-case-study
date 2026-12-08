@@ -1,0 +1,26 @@
+# Documentation-only allowlist. Review the staged files before every publication.
+*
+!*/
+!/*.md
+!/.gitignore
+!/.gitattributes
+!/docs/*.md
+!/decisions/*.md
+!/assets/*.svg
+
+# Defense in depth: application and operational artifacts stay private.
+.env*
+*.php
+*.sql
+*.sqlite*
+*.db
+*.zip
+*.log
+*.pem
+*.key
+*.p12
+*.csv
+*.xlsx
+node_modules/
+vendor/
+private*/
